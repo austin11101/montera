@@ -1,0 +1,19 @@
+{
+  "name": "monterra-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/monterra_Admin",
+    "apps/monterra-buyer",
+    "apps/monterra-seller-dashboard"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev:admin": "npm --workspace apps/monterra_Admin run dev",
+    "dev:buyer": "npm --workspace apps/monterra-buyer run dev",
+    "dev:seller": "npm --workspace apps/monterra-seller-dashboard run dev",
+    "build:admin": "npm --workspace apps/monterra_Admin run build",
+    "build:buyer": "npm --workspace apps/monterra-buyer run build",
+    "build:seller": "npm --workspace apps/monterra-seller-dashboard run build"
+  }
+}
